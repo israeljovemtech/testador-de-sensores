@@ -118,6 +118,13 @@ export default function Fase3NotificacaoScreen({ navigation }) {
       setErro('');
       setMissaoConcluida(false);
 
+      const permissaoConcedida = await solicitarPermissaoSeNecessario();
+
+      if (!permissaoConcedida) {
+        setStatusMissao('Permissão de notificação negada. Ative nas configurações do sistema.');
+        return;
+      }
+
       // Aqui a API agenda uma notificacao local para alguns segundos depois.
       const identificador = await Notifications.scheduleNotificationAsync({
         content: {
@@ -153,6 +160,7 @@ export default function Fase3NotificacaoScreen({ navigation }) {
   // Cancela a notificacao que ainda esta esperando para aparecer.
   async function cancelarMensagem() {
     if (!idNotificacao) {
+      setStatusMissao('Nenhuma mensagem pendente para cancelar.');
       return;
     }
 

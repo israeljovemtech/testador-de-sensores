@@ -1,205 +1,253 @@
-﻿# ExploradorDEV
+<div align="center">
 
-ExploradorDEV é um aplicativo mobile gamificado criado com React Native e Expo SDK 54. O projeto apresenta um mapa de fases em que cada etapa explora uma API nativa do ecossistema Expo, como câmera, sensores, notificações locais e feedback háptico.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F6E56,100:173404&height=160&section=header" width="100%" />
 
-O objetivo é servir como base de estudo e demonstração prática para recursos nativos em apps React Native.
+# 🧭 ExploradorDEV
+
+### App mobile gamificado para explorar APIs nativas do Expo SDK 54
+
+<br>
+
+[![Repositório](https://img.shields.io/badge/📂_REPOSITÓRIO-0F6E56?style=for-the-badge&logo=github&logoColor=F1F5F9)](https://github.com/raelmz/exploradordev)
+[![Expo](https://img.shields.io/badge/⚡_EXPO_SDK_54-173404?style=for-the-badge&logo=expo&logoColor=F1F5F9)](https://docs.expo.dev/versions/v54.0.0/)
+
+<br>
+
+[![React Native](https://img.shields.io/badge/React_Native-0F6E56?style=flat-square&logo=react&logoColor=F1F5F9)](https://reactnative.dev/)
+[![Expo](https://img.shields.io/badge/Expo-173404?style=flat-square&logo=expo&logoColor=F1F5F9)](https://expo.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-444441?style=flat-square&logo=javascript&logoColor=F1F5F9)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![Mobile](https://img.shields.io/badge/Mobile-1A1A18?style=flat-square&logo=android&logoColor=F1F5F9)](https://expo.dev/go)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
+
+## 📑 Índice
+
+`Sobre` · `Funcionalidades` · `Stack` · `Fluxo` · `Estrutura` · `Rodando localmente` · `Rodando no celular` · `Permissões` · `Correções aplicadas` · `Autores`
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
+
+## Sobre
+
+> **ExploradorDEV** é um aplicativo mobile em formato de mapa de fases, criado com **React Native** e **Expo SDK 54**, onde cada desafio demonstra uma API nativa do ecossistema Expo.
+
+O projeto foi desenvolvido em dupla durante o módulo de **React Native** do curso **Jovem Tech**, como uma vitrine prática para câmera, acelerômetro, notificações locais e feedback háptico. A proposta é transformar recursos técnicos em pequenas missões interativas, facilitando estudo, demonstração e testes em dispositivo físico.
+
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
 
 ## Funcionalidades
 
-### Fase 1 - Fotógrafo Explorador
+<table>
+<tr>
+<td width="25%" valign="top">
 
-Tela: `src/screens/Fase1CâmeraScreen.js`
+**📸 Fase 1**
+Solicita permissão de câmera, abre preview ao vivo, captura uma foto e exibe a imagem salva no cache do app.
 
-Biblioteca: `expo-camera`
+</td>
+<td width="25%" valign="top">
 
-Permite solicitar permissão de câmera, abrir o preview ao vivo, capturar uma foto e exibir a prévia da imagem capturada com seu URI local.
+**🧭 Fase 2**
+Usa o acelerômetro para mover o explorador horizontalmente conforme a inclinação do celular.
 
-### Fase 2 - Explorador em Movimento
+</td>
+<td width="25%" valign="top">
 
-Tela: `src/screens/Level2ExpoSensors.js`
+**📩 Fase 3**
+Agenda uma notificação local e conclui a missão quando o jogador toca na mensagem recebida.
 
-Biblioteca: `expo-sensors`
+</td>
+<td width="25%" valign="top">
 
-Usa o acelerômetro para mover um personagem horizontalmente conforme a inclinação do aparelho. A tela também exibe dados do eixo X e trata o caso em que o acelerômetro não está disponível.
+**📳 Fase 4**
+Permite testar padrões de vibração e reproduzir uma sequência secreta de feedback háptico.
 
-### Fase 3 - Mensagem Secreta
+</td>
+</tr>
+</table>
 
-Tela: `src/screens/Fase3NotificacaoScreen.js`
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
 
-Biblioteca: `expo-notifications`
-
-Solicita permissão de notificações, cria canal de notificação no Android, agenda uma notificação local e conclui a missão quando o usuário toca na notificação.
-
-### Fase 4 - Código de Vibração
-
-Tela: `src/screens/Level4Haptics.js`
-
-Biblioteca: `expo-haptics`
-
-Apresenta botões com diferentes tipos de feedback háptico e desafia o usuário a reproduzir uma sequência correta de vibrações.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
 
 ## Stack
 
-- React `19.1.0`
-- React Native `0.81.5`
-- Expo `~54.0.34`
-- React Navigation Native Stack
-- Expo Câmera
-- Expo Sensors
-- Expo Notifications
-- Expo Haptics
-- Expo Status Bar
-- Expo Splash Screen
+<div align="center">
 
-## Pré-requisitos
+![React](https://img.shields.io/badge/React-0F6E56?style=flat-square&logo=react&logoColor=F1F5F9)
+![React Native](https://img.shields.io/badge/React_Native-0F6E56?style=flat-square&logo=react&logoColor=F1F5F9)
+![Expo](https://img.shields.io/badge/Expo-173404?style=flat-square&logo=expo&logoColor=F1F5F9)
+![Expo Camera](https://img.shields.io/badge/Expo_Camera-173404?style=flat-square&logo=camera&logoColor=F1F5F9)
+![Expo Sensors](https://img.shields.io/badge/Expo_Sensors-444441?style=flat-square&logo=accelerometer&logoColor=F1F5F9)
+![Expo Notifications](https://img.shields.io/badge/Expo_Notifications-444441?style=flat-square&logo=maildotru&logoColor=F1F5F9)
+![Expo Haptics](https://img.shields.io/badge/Expo_Haptics-1A1A18?style=flat-square&logo=android&logoColor=F1F5F9)
 
-Antes de executar o projeto, tenha instalado:
+</div>
 
-- Node.js
-- npm
-- Expo via `npx expo`
-- Expo Go no dispositivo físico, ou um emulador/simulador configurado
+| Tecnologia | Papel no projeto |
+|---|---|
+| **Expo SDK 54** | Base de execução e integração com APIs nativas |
+| **React Native 0.81.5** | Interface mobile e componentes nativos |
+| **React 19.1.0** | Composição das telas e estados |
+| **React Navigation** | Navegação entre o mapa e as fases |
+| **expo-camera** | Permissão, preview e captura de imagem |
+| **expo-sensors** | Leitura do acelerômetro |
+| **expo-notifications** | Canal Android, permissão e notificação local |
+| **expo-haptics** | Vibrações e feedback tátil |
 
-Para testar câmera, acelerômetro, notificações e haptics com maior fidelidade, use um dispositivo físico.
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
 
-## Instalação
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
 
-Clone o projeto e instale as dependências:
+## Fluxo
 
-```bash
-npm install
+```mermaid
+flowchart LR
+    A["🏠 Mapa de fases"] --> B["📸 Fase 1: câmera"]
+    A --> C["🧭 Fase 2: acelerômetro"]
+    A --> D["📩 Fase 3: notificação"]
+    A --> E["📳 Fase 4: haptics"]
+    B --> F["✅ Evidência capturada"]
+    C --> G["✅ Movimento testado"]
+    D --> H["✅ Mensagem aberta"]
+    E --> I["✅ Código desbloqueado"]
+
+    classDef primary fill:#0F6E56,stroke:#0F6E56,stroke-width:1px,color:#F1F5F9
+    classDef secondary fill:#173404,stroke:#173404,stroke-width:1px,color:#F1F5F9
+    classDef neutral fill:#444441,stroke:#444441,stroke-width:1px,color:#F1F5F9
+
+    class A primary
+    class B,C,D,E secondary
+    class F,G,H,I neutral
 ```
 
-## Como executar
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
 
-Inicie o servidor de desenvolvimento:
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
+
+## Estrutura
+
+```text
+exploradordev/
+├── assets/
+│   ├── adaptive-icon.png
+│   ├── bg_level2.png
+│   ├── explorer.png
+│   ├── favicon.png
+│   ├── icone.png
+│   ├── notificacao.caf
+│   ├── notificacao.mp3
+│   ├── notificacao.wav
+│   └── splash-icon.png
+├── src/
+│   └── screens/
+│       ├── Fase1CameraScreen.js
+│       ├── Fase3NotificacaoScreen.js
+│       ├── HomeScreen.js
+│       ├── Level2ExpoSensors.js
+│       └── Level4Haptics.js
+├── App.js
+├── app.json
+├── index.js
+├── package.json
+└── README.md
+```
+
+- `App.js` configura a navegação principal com Native Stack.
+- `HomeScreen.js` exibe o mapa com as quatro fases.
+- `Fase1CameraScreen.js` controla permissão, preview e captura da câmera.
+- `Level2ExpoSensors.js` escuta o acelerômetro e move o personagem.
+- `Fase3NotificacaoScreen.js` prepara canal, permissão e agendamento local.
+- `Level4Haptics.js` concentra os botões de vibração e o desafio da sequência.
+
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
+
+## Rodando localmente
+
+```bash
+git clone https://github.com/raelmz/exploradordev.git
+cd exploradordev
+npm install
+npm start
+```
+
+Scripts disponíveis:
+
+| Script | Descrição |
+|---|---|
+| `npm start` | Inicia o Expo Dev Server com QR Code |
+| `npm run android` | Abre no Android/emulador |
+| `npm run ios` | Abre no iOS/simulador |
+| `npm run web` | Abre a versão web com React Native Web |
+
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
+
+## Rodando no celular
+
+1. Instale o **Expo Go** no celular pela Play Store ou App Store.
+2. No computador, rode:
 
 ```bash
 npm start
 ```
 
-Executar diretamente no Android:
+3. Deixe o celular e o computador na **mesma rede Wi-Fi**.
+4. Escaneie o QR Code exibido no terminal ou na página do Expo.
+5. Teste preferencialmente em aparelho físico, porque câmera, acelerômetro, notificações e haptics dependem de hardware real.
+
+Se o QR Code não conectar, inicie usando túnel:
 
 ```bash
-npm run android
+npx expo start --tunnel
 ```
 
-Executar diretamente no iOS:
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
 
-```bash
-npm run ios
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
 
-Executar no navegador:
+## Permissões
 
-```bash
-npm run web
-```
+| Recurso | Onde aparece | Observação |
+|---|---|---|
+| **Câmera** | Fase 1 | O app solicita permissão antes de abrir o preview |
+| **Acelerômetro** | Fase 2 | Funciona melhor em celular físico |
+| **Notificações** | Fase 3 | O app solicita permissão antes de agendar a mensagem |
+| **Haptics** | Fase 4 | A intensidade varia por aparelho e sistema operacional |
 
-## Scripts disponíveis
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
 
-| Script | Descrição |
-| --- | --- |
-| `npm start` | Inicia o Expo Dev Server. |
-| `npm run android` | Abre o app no Android via Expo. |
-| `npm run ios` | Abre o app no iOS via Expo. |
-| `npm run web` | Abre o app na versão web. |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
 
-## Rotas
+## Correções aplicadas
 
-As rotas são configuradas em `App.js` com `@react-navigation/native-stack`.
+- Corrigida a codificação dos textos do projeto para UTF-8.
+- Corrigido o `app.json`, que apontava o splash para um arquivo inexistente.
+- Adicionadas dependências web compatíveis com Expo SDK 54: `react-dom` e `react-native-web`.
+- Ajustada a Fase 3 para solicitar permissão antes de agendar notificações.
+- Validado o projeto com `expo-doctor`: **18/18 checks passaram**.
 
-| Rota | Componente | Descrição |
-| --- | --- | --- |
-| `Home` | `HomeScreen` | Mapa inicial com os cards das fases. |
-| `Fase1` | `Fase1CâmeraScreen` | Fase de captura com câmera. |
-| `Level2` | `Level2ExpoSensors` | Fase de movimento com acelerômetro. |
-| `Fase3` | `Fase3NotificacaoScreen` | Fase de notificação local. |
-| `Level4` | `Level4Haptics` | Fase de feedback háptico. |
+<div align="right"><a href="#-índice">⬆ voltar ao topo</a></div>
 
-## Estrutura do projeto
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F6E56&height=3&section=header" width="100%" />
 
-```text
-.
-|-- App.js
-|-- package.json
-|-- README.md
-|-- assets/
-|-- src/
-|   `-- screens/
-|       |-- HomeScreen.js
-|       |-- Fase1CameraScreen.js
-|       |-- Level2ExpoSensors.js
-|       |-- Fase3NotificacaoScreen.js
-|       `-- Level4Haptics.js
-|-- Bug Bounty - Level 2.md
-`-- Bug Bounty - Level 4.md
-```
+## Autores
 
-## Permissões e recursos nativos
+<div align="center">
 
-### Câmera
+Desenvolvido por **Israel Menezes** e **Allan Maxmo** durante o módulo de **React Native** do curso **Jovem Tech**.
 
-A Fase 1 usa `expo-camera` e depende da permissão de câmera. Caso a permissão seja negada, a tela mostra uma mensagem e oferece a ação para solicitar permissão quando permitido pelo sistema.
+[![GitHub](https://img.shields.io/badge/GitHub-raelmz-0F6E56?style=flat-square&logo=github&logoColor=F1F5F9)](https://github.com/raelmz)
+[![GitHub](https://img.shields.io/badge/GitHub-allnmaxmo-173404?style=flat-square&logo=github&logoColor=F1F5F9)](https://github.com/allnmaxmo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Israel_Menezes-173404?style=flat-square&logo=linkedin&logoColor=F1F5F9)](https://www.linkedin.com/in/raelmz/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-raeldev.vercel.app-444441?style=flat-square&logo=vercel&logoColor=F1F5F9)](https://raeldev.vercel.app)
 
-### Accelerometer
+</div>
 
-A Fase 2 usa `Accelerometer` de `expo-sensors`. O recurso depende de hardware compatível. Em dispositivos sem acelerômetro, a tela deve exibir uma mensagem de sensor indisponível.
-
-### Notificações
-
-A Fase 3 usa `expo-notifications`. No Android, a tela cria um canal de notificação antes de agendar a mensagem local. No iOS e Android, o usuário precisa conceder permissão para que a notificação seja exibida corretamente.
-
-### Haptics
-
-A Fase 4 usa `expo-haptics`. O resultado pode variar conforme o dispositivo, sistema operacional e disponibilidade de motor háptico. Em alguns ambientes, especialmente simuladores, o feedback pode ser limitado ou imperceptível.
-
-## Assets principais
-
-O projeto usa arquivos locais em `assets/`, incluindo imagens de fundo e sprites usados nas fases.
-
-Exemplos usados no código:
-
-- `assets/bg_level2.png`
-- `assets/explorer.png`
-
-## Documentos de apoio
-
-O projeto possui relatórios auxiliares com análises de comportamento e riscos:
-
-- `Bug Bounty - Level 2.md`
-- `Bug Bounty - Level 4.md`
-
-Esses documentos complementam o README com cenários de teste, causas prováveis e recomendações de correção.
-
-## Boas práticas de desenvolvimento
-
-- Teste recursos nativos em aparelho físico sempre que possível.
-- Valide permissões antes de chamar APIs sensíveis.
-- Trate falhas de hardware como parte esperada da experiência.
-- Evite depender exclusivamente de câmera, sensores, notificações ou vibração para feedback crítico.
-- Mantenha as fases desacopladas em arquivos separados dentro de `src/screens`.
-
-## Troubleshooting
-
-### A câmera não abre
-
-Verifique se a permissão de câmera foi concedida. Se a permissão foi negada permanentemente, habilite manualmente nas configurações do sistema.
-
-### O personagem da Fase 2 não se move
-
-Confirme que o teste está sendo feito em um dispositivo com acelerômetro. Em simuladores ou ambientes sem sensor físico, o movimento pode não funcionar.
-
-### A notificação não aparece
-
-Verifique as permissões de notificação do sistema. No Android, confirme também se notificações do app estão habilitadas nas configurações.
-
-### A vibração não é percebida
-
-Teste em um dispositivo físico com motor háptico. Simuladores podem não reproduzir vibrações, e a intensidade pode variar entre Android e iOS.
-
-## Licença
-
-Este projeto está marcado como privado em `package.json`. Defina uma licença antes de publicar ou distribuir o código.
-
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F6E56,100:173404&height=100&section=footer" width="100%" />
